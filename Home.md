@@ -46,12 +46,12 @@ This actor is mainly for spawn the nodes actor, set the position of the nodes, a
 ## NODE
 in the .. \Content\Node folder, nodeBlueprint.
 ### Variables:
-LastBroadcastNum: storage the last time receiving broadcast number, if receive same the broadcast number again, the node will not deal this route request , only add to route table.
-RoutingTable:  route tables that be storage in this node
-MyId: the ip address of this node
-MinHopCount: the temporary variables when find the next hop in the FindNextHopByHopCount() function.
-NextHop: same as above
-MyPOS: the position of the node
+        LastBroadcastNum: storage the last time receiving broadcast number, if receive same the broadcast number again, the node will not deal this route request , only add to route table.
+        RoutingTable:  route tables that be storage in this node
+        MyId: the ip address of this node
+        MinHopCount: the temporary variables when find the next hop in the FindNextHopByHopCount() function.
+        NextHop: same as above
+        MyPOS: the position of the node
 
 ### Functions:
 	ReceiveRreq(): receive the route request from main node or other node, when receive the request, add to the route table and make the respond back or request again to its neighbor
@@ -70,15 +70,15 @@ MyPOS: the position of the node
 
 ### Variables:
 	RoutingTable: route tables that be storage in this node
-MinHopCount: the temporary variables when find the next hop in the FindNextHopByHopCount() function.
-NextHop: same as above
-RequestNodeId: the main node will request node id number
-TotalNodesNum: get the total nodes number from the game state
-PollInterval: get the time period of polling from the game state, then main node will request the node every poll interval time
-MainNodeId: get the main node id (ip address) from game state
-NodeOriginNum: get the origin node id(ip address) from game state, the first id number that main node will request
-RreqNum: broadcast number, this number will be added one every time when main node send broadcast.
-MainNodePOS: the position of the main node. In the level blueprint, after getting the random position form the box, then set the main node position, call the SetMainNodePOS() function of this blueprint.
+        MinHopCount: the temporary variables when find the next hop in the FindNextHopByHopCount() function.
+        NextHop: same as above
+        RequestNodeId: the main node will request node id number
+        TotalNodesNum: get the total nodes number from the game state
+        PollInterval: get the time period of polling from the game state, then main node will request the node every poll interval time
+        MainNodeId: get the main node id (ip address) from game state
+        NodeOriginNum: get the origin node id(ip address) from game state, the first id number that main node will request
+        RreqNum: broadcast number, this number will be added one every time when main node send broadcast.
+        MainNodePOS: the position of the main node. In the level blueprint, after getting the random position form the box, then set the main node position, call the SetMainNodePOS() function of this blueprint.
 
 
 ### Functions:
